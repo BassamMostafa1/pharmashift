@@ -1,0 +1,22 @@
+# .NET / Backend
+bin/
+obj/
+*.user
+*.suo
+*.lscache
+.vs/
+*.log
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+.env
+.env.*
+!.env.example
+
+# OS / Temp
+.DS_Store
+Thumbs.db
+tempCodeRunnerFile.bat
